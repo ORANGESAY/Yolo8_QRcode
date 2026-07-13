@@ -1,0 +1,5 @@
+# YOLO 数据配置
+path: datasets/qr
+train: images/train
+val: images/val
+names: [qrcode]

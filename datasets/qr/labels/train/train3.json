@@ -1,0 +1,28 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "QRcode",
+      "points": [
+        [
+          195.00985221674878,
+          74.49014778325125
+        ],
+        [
+          271.3645320197044,
+          151.33743842364532
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\..\\images\\train\\train3.png",
+  "imageData": null,
+  "imageHeight": 281,
+  "imageWidth": 458
+}

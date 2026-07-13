@@ -1,0 +1,8 @@
+__pycache__/
+.downloads/
+*.py[cod]
+.pytest_cache/
+.streamlit/
+output/
+datasets/qr/labels/*.cache
+datasets/qr/result/

@@ -1,0 +1,36 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "QRcode",
+      "points": [
+        [
+          178.50000000000003,
+          72.46296296296298
+        ],
+        [
+          245.62962962962965,
+          69.68518518518519
+        ],
+        [
+          245.16666666666669,
+          142.37037037037038
+        ],
+        [
+          177.5740740740741,
+          140.9814814814815
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\..\\images\\val\\val2.png",
+  "imageData": null,
+  "imageHeight": 244,
+  "imageWidth": 432
+}

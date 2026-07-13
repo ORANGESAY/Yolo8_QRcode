@@ -1,0 +1,40 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "QRcode",
+      "points": [
+        [
+          193.71153846153845,
+          64.84615384615384
+        ],
+        [
+          256.21153846153845,
+          73.5
+        ],
+        [
+          257.1730769230769,
+          139.84615384615384
+        ],
+        [
+          194.19230769230768,
+          144.65384615384616
+        ],
+        [
+          194.19230769230768,
+          144.1730769230769
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\..\\images\\train\\train4.png",
+  "imageData": null,
+  "imageHeight": 297,
+  "imageWidth": 448
+}

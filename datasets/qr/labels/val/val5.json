@@ -1,0 +1,28 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "QRcode",
+      "points": [
+        [
+          192.63285024154587,
+          46.69806763285025
+        ],
+        [
+          256.8840579710145,
+          111.43236714975845
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "rectangle",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "..\\..\\images\\val\\val5.png",
+  "imageData": null,
+  "imageHeight": 219,
+  "imageWidth": 450
+}
